@@ -48,6 +48,8 @@ unlinked_spec.ds
 
 # Android related
 **/android/**/gradle-wrapper.jar
+**/android/keystore.properties
+**/android/app/google-services.json
 .gradle/
 **/android/captures/
 **/android/gradlew
